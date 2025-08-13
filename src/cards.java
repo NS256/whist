@@ -1,3 +1,3 @@
-public class cards {
+public class Cards {
     
 }
